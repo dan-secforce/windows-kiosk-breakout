@@ -79,7 +79,7 @@
 
 **Download Files**: Force download prompt → Save As dialog → File browser
 
-***Breakout Tool**: Visit external URLs → https://break.yxz.red
+**Breakout Tool**: Visit external URLs → https://break.yxz.red
 
 ## Scripts
 
